@@ -1,0 +1,8 @@
+flask==3.1.2
+flask-cors==6.0.2
+aiohttp==3.10.11
+requests==2.32.3
+pillow==11.1.0
+opencv-python==4.10.0.84
+moviepy==2.1.1
+numpy==2.2.1
