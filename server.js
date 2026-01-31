@@ -1429,7 +1429,7 @@ app.post('/api/update-keys', async (req, res) => {
   try {
     console.log('🔑 API key update request received');
     
-    const { geminiApiKey, runwayApiKey, stabilityApiKey, pixazoApiKey } = req.body;
+    const { geminiApiKey, skyworkApiKey } = req.body;
     
     // Validate required Gemini API key
     if (!geminiApiKey || !geminiApiKey.trim()) {
@@ -1450,9 +1450,7 @@ app.post('/api/update-keys', async (req, res) => {
     // Update API keys with testing
     const result = await apiKeyManager.updateApiKeys({
       geminiApiKey: geminiApiKey.trim(),
-      runwayApiKey: runwayApiKey?.trim(),
-      stabilityApiKey: stabilityApiKey?.trim(),
-      pixazoApiKey: pixazoApiKey?.trim()
+      skyworkApiKey: skyworkApiKey?.trim()
     });
     
     if (result.success) {

@@ -173,16 +173,8 @@ class ApiKeyManager {
                 updatedEnv.GEMINI_API_KEY = newKeys.geminiApiKey;
             }
             
-            if (newKeys.runwayApiKey) {
-                updatedEnv.RUNWAYML_API_KEY = newKeys.runwayApiKey;
-            }
-            
-            if (newKeys.stabilityApiKey) {
-                updatedEnv.STABILITY_API_KEY = newKeys.stabilityApiKey;
-            }
-            
-            if (newKeys.pixazoApiKey) {
-                updatedEnv.PIXAZO_API_KEY = newKeys.pixazoApiKey;
+            if (newKeys.skyworkApiKey) {
+                updatedEnv.SKYWORK_API_KEY = newKeys.skyworkApiKey;
             }
 
             // Write updated .env file
